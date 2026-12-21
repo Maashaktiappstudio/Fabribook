@@ -3971,5 +3971,23 @@
       syncAppAdVisibility();
     })();
   </script>
+  <!-- Auto-injected Native Android Print Shim -->
+  <script id="msw-native-print-shim">
+    (function () {
+      if (window.__mswNativePrintReady) return;
+      window.__mswNativePrintReady = true;
+      var nativePrint = typeof window.print === 'function' ? window.print.bind(window) : null;
+      window.print = function (jobName) {
+        try {
+          if (window.AndroidDownloadBridge && typeof window.AndroidDownloadBridge.printDocument === 'function') {
+            var title = (typeof jobName === 'string' && jobName.trim()) ? jobName.trim() : (document.title || 'FabriBook');
+            window.AndroidDownloadBridge.printDocument(title);
+            return;
+          }
+        } catch (e) {}
+        if (nativePrint) nativePrint();
+      };
+    })();
+  </script>
 </body>
 </html>
