@@ -2,7 +2,7 @@
 // Service Worker: FabriBook (100% Offline-First)
 // એપ ઇન્સ્ટોલ કર્યા પછી ઇન્ટરનેટ વગર સંપૂર્ણ ચાલે તે માટે
 // ============================================================================
-const CACHE_VERSION = 'fabribook-offline-v1.0.0';
+const CACHE_VERSION = 'fabribook-offline-v3-v1.0.0';
 const CORE_ASSETS = [
   './',
   './index.html',

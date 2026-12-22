@@ -3,7 +3,7 @@
 100% ઓફલાઇન સપોર્ટ ધરાવતી ગુજરાતી વેબ અને Android એપ્લિકેશન.
 
 ## 📲 ડાઉનલોડ અને લાઈવ લિંક (Download & Live Links)
-* **Android APK ડાઉનલોડ (v1.0.1)**: [FabriBook-v1.0.1.apk](https://github.com/Maashaktiappstudio/FabriBook/releases)
+* **Android APK ડાઉનલોડ (v1.2.1)**: [FabriBook-v1.2.1.apk](https://github.com/Maashaktiappstudio/FabriBook/releases)
 * **વેબ એપ (Live PWA)**: [https://maashaktiappstudio.github.io/FabriBook/](https://maashaktiappstudio.github.io/FabriBook/)
 
 ## ✨ મુખ્ય વિશેષતાઓ (Key Features)
