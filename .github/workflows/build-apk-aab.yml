@@ -558,7 +558,7 @@ jobs:
       - name: Update version and configure signing
         run: |
           VERSION_CODE=${{ github.run_number }}
-          VERSION_NAME="1.0.${{ github.run_number }}"
+          VERSION_NAME="1.2.${{ github.run_number }}"
           sed -i "s/versionCode [0-9]*/versionCode $VERSION_CODE/" android/app/build.gradle
           sed -i "s/versionName \"[^\"]*\"/versionName \"$VERSION_NAME\"/" android/app/build.gradle
           echo "VERSION_NAME=$VERSION_NAME" >> $GITHUB_ENV
@@ -615,3 +615,4 @@ jobs:
             dist/*.apk
             dist/*.aab
           fail_on_unmatched_files: true
+
